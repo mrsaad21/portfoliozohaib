@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-black font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display font-semibold tracking-[-0.03em]; }
+  section[id] { scroll-margin-top: 4rem; }
+  :focus-visible { outline: 2px solid #FF9A52; outline-offset: 3px; border-radius: 4px; }
+  ::selection { background: #F28C3D; color: #000; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
